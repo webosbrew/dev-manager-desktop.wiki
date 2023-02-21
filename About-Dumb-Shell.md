@@ -1,0 +1,1 @@
+On webOS 4 and below, you may see this when you open a terminal session.
